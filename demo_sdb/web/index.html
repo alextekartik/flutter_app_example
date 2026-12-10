@@ -33,7 +33,12 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
-  <script src="assets/packages/tekaly_assets/js/tekaly_splash.js"></script>
+  <!-- The splash while the app loads: the tekartik logo, the name of the
+       app, the theme's colors; hidden once the app is ready. -->
+  <script src="assets/packages/tekaly_assets/js/tekaly_app_splash.js"
+    data-logo="assets/packages/tekaly_assets/img/tekartik_logo_256.png"
+    data-name="Notepad SimpleDB"
+    data-background="#141218" data-color="#E6E0E9" data-accent="#D0BCFF"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

@@ -83,7 +83,8 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
     - packages/tekaly_assets/img/tekartik_logo_256.png
-    - packages/tekaly_assets/js/tekaly_splash.js
+    # The splash while the web app loads (web/index.html).
+    - packages/tekaly_assets/js/tekaly_app_splash.js
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/assets-and-images/#resolution-aware.
